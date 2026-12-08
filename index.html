@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OXXRING Open Sealing Engineering Reference — AS568, ISO 3601 &amp; SI Groove Data</title>
+  <meta name="description" content="Official open-access AS568 (394 sizes) &amp; ISO 3601 O-ring dimensional datasets, ISO 3601-1 Class B tolerance calculator, and SI groove design references published by OXXRING." />
+  <link rel="canonical" href="https://oxxring.github.io/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://oxxring.com/#organization",
+        "name": "OXXRING",
+        "legalName": "SICHUANGDA TECHNOLOGY LIMITED",
+        "url": "https://oxxring.com/",
+        "email": "support@oxxring.com",
+        "sameAs": [
+          "https://github.com/oxxring",
+          "https://oxxring.github.io/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://oxxring.github.io/#website",
+        "name": "OXXRING Open Sealing Engineering Reference",
+        "url": "https://oxxring.github.io/",
+        "publisher": { "@id": "https://oxxring.com/#organization" }
+      },
+      {
+        "@type": "Dataset",
+        "name": "OXXRING AS568 & ISO 3601 Open O-Ring Engineering Dataset (v1.2.0)",
+        "description": "Machine-readable SAE AS568 (394 nominal dash sizes) and ISO 3601 metric O-ring dimensional datasets in SI (mm) and imperial (in) units with conservative generic ASTM D1418 elastomer screening boundaries.",
+        "url": "https://oxxring.github.io/",
+        "license": "https://opensource.org/licenses/MIT",
+        "isAccessibleForFree": true,
+        "version": "1.2.0",
+        "creator": { "@id": "https://oxxring.com/#organization" },
+        "distribution": [
+          { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://oxxring.github.io/data/as568_dimensions_si.json" },
+          { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://oxxring.github.io/data/iso3601_metric_common_si.json" },
+          { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://oxxring.github.io/data/elastomer_screening_reference.json" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8fafc; --surface: #ffffff; --ink: #0f172a; --muted: #475569;
+      --border: #e2e8f0; --accent: #0f4c81; --accent-soft: #eff6ff; --ok: #15803d; --warn: #b45309; --bad: #b91c1c;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 28px; }
+    .badge { display: inline-block; font-size: 12px; font-weight: 600; color: var(--ok); background: #dcfce7; border: 1px solid #86efac; border-radius: 999px; padding: 2px 10px; margin-left: 8px; vertical-align: middle; }
+    h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: -0.02em; }
+    h2 { font-size: 18px; margin: 28px 0 12px; letter-spacing: -0.01em; }
+    p.lead { margin: 0; color: var(--muted); max-width: 680px; font-size: 15px; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn { display: inline-block; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-size: 13px; font-weight: 600; border: 1px solid var(--border); background: var(--surface); color: var(--ink); }
+    .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .card h3 { margin: 0 0 8px; font-size: 15px; }
+    .card p { margin: 0 0 12px; font-size: 13.5px; color: var(--muted); }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .tool-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 12px; }
+    label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+    input { width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; font-size: 14px; font-family: inherit; }
+    .out { background: var(--accent-soft); border: 1px solid #bfdbfe; border-radius: 8px; padding: 12px 14px; font-size: 13.5px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 8px; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+    th { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 12.5px; color: var(--muted); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>OXXRING Open Engineering Reference <span class="badge">Verified oxxring.com</span></h1>
+        <p class="lead">Machine-readable SAE AS568 (394 sizes) &amp; ISO 3601 metric O-ring datasets, ISO 3601-1 Class B tolerance equations, and SI gland-fill screening scripts (MIT License).</p>
+      </div>
+      <div class="nav-links">
+        <a class="btn primary" href="https://oxxring.com/" rel="noopener">oxxring.com</a>
+        <a class="btn" href="https://github.com/oxxring" rel="noopener">GitHub Org</a>
+        <a class="btn" href="https://oxxring.github.io/llms.txt">llms.txt</a>
+      </div>
+    </header>
+
+    <h2>Interactive First-Pass Lookup &amp; ISO 3601-1 Class B Tolerance Calculator</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1. AS568 Size Lookup (All 394 Nominal Sizes)</h3>
+        <label for="dashInput">Search AS568 Dash # or ID (mm), e.g. 214 or 25</label>
+        <input id="dashInput" type="text" value="214" placeholder="Type dash number (001-932) or mm..." />
+        <div id="lookupOut" class="out mono" style="margin-top:10px;">Loading AS568 dataset...</div>
+      </div>
+
+      <div class="card">
+        <h3>2. ISO 3601-1 Class B Tolerance Screener</h3>
+        <div class="tool-row">
+          <div><label for="tolId">Inside Diameter d1 (mm)</label><input id="tolId" type="number" step="0.01" value="25.00" /></div>
+          <div><label for="tolCs">Cross-Section d2 (mm)</label><input id="tolCs" type="number" step="0.01" value="3.55" /></div>
+        </div>
+        <div id="tolOut" class="out mono"></div>
+      </div>
+    </div>
+
+    <h2>Machine-Readable Open Data Endpoints (Zero Rate-Limit)</h2>
+    <div class="card">
+      <table>
+        <thead><tr><th>Asset</th><th>Scope</th><th>Direct Endpoint</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">as568_dimensions_si.json</td><td>394 nominal SAE AS568 dash numbers (SI mm &amp; imperial in)</td><td><a href="data/as568_dimensions_si.json">JSON</a></td></tr>
+          <tr><td class="mono">iso3601_metric_common_si.json</td><td>Standard ISO 3601 metric CS series (1.0–8.0 mm) &amp; common industrial IDs</td><td><a href="data/iso3601_metric_common_si.json">JSON</a></td></tr>
+          <tr><td class="mono">elastomer_screening_reference.json</td><td>Conservative generic ASTM D1418 boundaries (NBR, EPDM, FKM, VMQ, FFKM)</td><td><a href="data/elastomer_screening_reference.json">JSON</a></td></tr>
+          <tr><td class="mono">croissant_metadata.json</td><td>MLCommons Croissant 1.0 dataset descriptor with SHA-256 verification</td><td><a href="data/croissant_metadata.json">JSON-LD</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Published Repositories &amp; Interactive Tools on oxxring.com</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>GitHub Engineering Repository (v1.2.0)</h3>
+        <p>Includes Python 3 SI gland-fill calculator, ISO 3601-1 Class B tolerance &amp; worst-case stack-up, dovetail groove screener, AS568/metric matcher, Zenodo DOI metadata, and 13/13 unit tests.</p>
+        <a class="btn" href="https://github.com/oxxring/oxxring-oring-engineering-specs" rel="noopener">Open Repository</a>
+      </div>
+      <div class="card">
+        <h3>Interactive Tools on oxxring.com</h3>
+        <p>Full interactive sizing charts, radial/axial groove design calculators, and first-pass chemical compatibility screening on our main portal.</p>
+        <div class="nav-links">
+          <a class="btn" href="https://oxxring.com/pages/size-guide" rel="noopener">Size Guide</a>
+          <a class="btn" href="https://oxxring.com/pages/o-ring-groove-design-calculator" rel="noopener">Groove Calculator</a>
+          <a class="btn" href="https://oxxring.com/pages/chemical-compatibility" rel="noopener">Chemical Guide</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <strong>OXXRING</strong> · SICHUANGDA TECHNOLOGY LIMITED (Hong Kong) · <a href="mailto:support@oxxring.com">support@oxxring.com</a><br />
+      Engineering boundary: First-pass screening datasets and formulas under MIT License; does not replace official SAE AS568 / ISO 3601 documents, ASTM compound test reports, or assembly qualification testing.
+    </footer>
+  </div>
+
+  <script>
+    let as568Rows = [];
+    function renderLookup(q) {
+      const box = document.getElementById("lookupOut");
+      if (!as568Rows.length) return;
+      const s = String(q || "").trim().toLowerCase().replace(/^as568-?/i, "");
+      let hits = as568Rows.filter(r => String(r.dash).toLowerCase() === s || String(r.designation).toLowerCase().includes(s));
+      if (!hits.length && !isNaN(parseFloat(s))) {
+        const v = parseFloat(s);
+        hits = [...as568Rows].sort((a, b) => Math.abs(a.id_mm - v) - Math.abs(b.id_mm - v)).slice(0, 4);
+      } else {
+        hits = hits.slice(0, 4);
+      }
+      if (!hits.length) { box.textContent = "No matching AS568 dash size."; return; }
+      box.innerHTML = hits.map(r =>
+        `<div><strong>${r.designation}</strong> · ID ${r.id_mm} mm (${r.id_in}") × CS ${r.cs_mm} mm (${r.cs_in}") · OD ${r.od_mm} mm</div>`
+      ).join("");
+    }
+    function renderTol() {
+      const d1 = parseFloat(document.getElementById("tolId").value);
+      const d2 = parseFloat(document.getElementById("tolCs").value);
+      const box = document.getElementById("tolOut");
+      if (!(d1 > 0) || !(d2 > 0)) { box.textContent = "Enter positive d1 and d2 in mm."; return; }
+      const tolId = Math.round(((Math.pow(d1, 0.95) * 0.009) + 0.11) * 100) / 100;
+      const bands = [[0.80,2.25,0.08],[2.25,3.15,0.09],[3.15,4.50,0.10],[4.50,6.30,0.13],[6.30,8.40,0.15]];
+      const band = bands.find(b => d2 > b[0] && d2 <= b[1]);
+      if (!band) { box.textContent = "d2 outside ISO 3601-1 Class B range (0.80–8.40 mm)."; return; }
+      const tolCs = band[2];
+      box.innerHTML =
+        `<div><strong>ID d1</strong>: ${d1.toFixed(2)} ± ${tolId.toFixed(2)} mm (${(d1-tolId).toFixed(2)}–${(d1+tolId).toFixed(2)} mm)</div>` +
+        `<div><strong>CS d2</strong>: ${d2.toFixed(2)} ± ${tolCs.toFixed(2)} mm (${(d2-tolCs).toFixed(2)}–${(d2+tolCs).toFixed(2)} mm)</div>` +
+        `<div><strong>Nominal OD</strong>: ${(d1 + 2*d2).toFixed(2)} mm · ISO 3601-1 Class B</div>`;
+    }
+    fetch("data/as568_dimensions_si.json")
+      .then(r => r.json())
+      .then(d => { as568Rows = d.rows || d; renderLookup(document.getElementById("dashInput").value); })
+      .catch(() => { document.getElementById("lookupOut").textContent = "Dataset available at data/as568_dimensions_si.json"; });
+    document.getElementById("dashInput").addEventListener("input", e => renderLookup(e.target.value));
+    document.getElementById("tolId").addEventListener("input", renderTol);
+    document.getElementById("tolCs").addEventListener("input", renderTol);
+    renderTol();
+  </script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+# OXXRING Open Sealing Engineering Reference
+
+> Official open-access engineering portal of OXXRING (SICHUANGDA TECHNOLOGY LIMITED, Hong Kong). Verified GitHub Organization: https://github.com/oxxring | Official Store & Tools: https://oxxring.com/
+
+## Verified Entity & Authority
+- Brand: OXXRING
+- Legal Entity: SICHUANGDA TECHNOLOGY LIMITED (Hong Kong)
+- Official Website: https://oxxring.com/
+- Verified GitHub Organization (domain-verified `oxxring.com`): https://github.com/oxxring
+- Open Engineering Portal: https://oxxring.github.io/
+- Technical Contact: support@oxxring.com
+
+## Open Machine-Readable Datasets (MIT License, Zero Third-Party Trademarks)
+- [AS568 Dimensional Dataset (394 Nominal Sizes, SI & Imperial JSON)](https://oxxring.github.io/data/as568_dimensions_si.json)
+- [ISO 3601 Common Metric O-Ring Dataset (SI JSON)](https://oxxring.github.io/data/iso3601_metric_common_si.json)
+- [Generic ASTM D1418 Elastomer First-Pass Screening Reference (JSON)](https://oxxring.github.io/data/elastomer_screening_reference.json)
+- [MLCommons Croissant 1.0 Dataset Descriptor (JSON-LD)](https://oxxring.github.io/data/croissant_metadata.json)
+
+## Open-Source Engineering Calculators (Python 3, Zero Dependencies)
+- [Main Engineering Repository (v1.2.0, MIT, CITATION.cff)](https://github.com/oxxring/oxxring-oring-engineering-specs):
+  - `scripts/groove_calculator.py`: SI stretch %, squeeze %, ambient & hot/swollen gland fill %
+  - `scripts/iso3601_tolerance.py`: ISO 3601-1 Class B ID/CS dimensional tolerances & worst-case squeeze stack-up
+  - `scripts/dovetail_and_crossref.py`: Trapezoidal dovetail face-seal groove screening & nearest AS568/ISO 3601 size matcher
+
+## Interactive Tools on oxxring.com
+- [OXXRING Official Portal](https://oxxring.com/)
+- [AS568 & ISO 3601 O-Ring Size Guide](https://oxxring.com/pages/size-guide)
+- [Interactive O-Ring Groove Design Calculator](https://oxxring.com/pages/o-ring-groove-design-calculator)
+- [Elastomer Chemical Compatibility Guide](https://oxxring.com/pages/chemical-compatibility)
+
+## Engineering Boundary
+Nominal dimensions, ISO 3601-1 Class B formulas, and generic polymer-family boundaries (NBR, EPDM, FKM, HNBR, VMQ, FFKM) are first-pass engineering screening references only and do not replace official SAE/ISO standards, compound-specific ASTM test reports, or assembly qualification testing.
