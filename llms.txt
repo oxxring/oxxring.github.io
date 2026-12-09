@@ -8,6 +8,8 @@
 - Official Website: https://oxxring.com/
 - Verified GitHub Organization (domain-verified `oxxring.com`): https://github.com/oxxring
 - Open Engineering Portal: https://oxxring.github.io/
+- Permanent CERN Zenodo Concept DOI (always latest): https://doi.org/10.5281/zenodo.25010078
+- Zenodo Version v1.2.1 DOI Record: https://doi.org/10.5281/zenodo.25010079
 - Technical Contact: support@oxxring.com
 
 ## Open Machine-Readable Datasets (MIT License, Zero Third-Party Trademarks)
@@ -17,7 +19,7 @@
 - [MLCommons Croissant 1.0 Dataset Descriptor (JSON-LD)](https://oxxring.github.io/data/croissant_metadata.json)
 
 ## Open-Source Engineering Calculators (Python 3, Zero Dependencies)
-- [Main Engineering Repository (v1.2.0, MIT, CITATION.cff)](https://github.com/oxxring/oxxring-oring-engineering-specs):
+- [Main Engineering Repository (v1.2.1, MIT, CITATION.cff, Zenodo DOI 10.5281/zenodo.25010078)](https://github.com/oxxring/oxxring-oring-engineering-specs):
   - `scripts/groove_calculator.py`: SI stretch %, squeeze %, ambient & hot/swollen gland fill %
   - `scripts/iso3601_tolerance.py`: ISO 3601-1 Class B ID/CS dimensional tolerances & worst-case squeeze stack-up
   - `scripts/dovetail_and_crossref.py`: Trapezoidal dovetail face-seal groove screening & nearest AS568/ISO 3601 size matcher
