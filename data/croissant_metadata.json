@@ -10,13 +10,18 @@
   "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
   "name": "OXXRING Open O-Ring Engineering Specs (AS568 & ISO 3601)",
   "description": "Open-access, machine-readable SAE AS568 (394 nominal dash sizes, 001-475 and 901-932) and ISO 3601 metric O-ring dimensional datasets in SI (mm) and imperial (in) units, conservative generic elastomer screening boundaries (NBR, EPDM, FKM, VMQ, FFKM), zero-dependency Python 3 SI gland-fill calculator, MLCommons Croissant metadata, and standalone embeddable HTML/JS reference widget. Zero third-party trademarks.",
-  "version": "1.1.0",
-  "datePublished": "2026-12-08",
+  "version": "1.2.1",
+  "datePublished": "2026-12-14",
   "license": "https://opensource.org/licenses/MIT",
   "url": "https://github.com/oxxring/oxxring-oring-engineering-specs",
   "sameAs": [
+    "https://doi.org/10.5281/zenodo.25010078",
+    "https://doi.org/10.34740/kaggle/dsv/24136467",
+    "https://www.kaggle.com/datasets/oxxringengineering/o-ring-engineering-specs-as568-and-iso-3601-si",
+    "https://oxxring.github.io/",
     "https://oxxring.com/pages/size-guide",
-    "https://oxxring.com/pages/o-ring-groove-design-calculator"
+    "https://oxxring.com/pages/o-ring-groove-design-calculator",
+    "https://oxxring.com/pages/chemical-compatibility"
   ],
   "creator": {
     "@type": "Organization",
