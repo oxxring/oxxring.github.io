@@ -19,6 +19,7 @@
 - Kaggle Public Dataset #1 Page: https://www.kaggle.com/datasets/oxxringengineering/o-ring-engineering-specs-as568-and-iso-3601-si
 - Permanent Kaggle Dataset DOI #2 (584-Compound Compression-Set & 7,736-Pairing Chemical Screening, MIT): https://doi.org/10.34740/kaggle/dsv/24639097
 - Kaggle Public Dataset #2 Page: https://www.kaggle.com/datasets/oxxringengineering/o-ring-elastomer-compression-set-and-chemical-584
+- Hugging Face Public Dataset (584 Compounds · 7,736 Pairings, MIT): https://huggingface.co/datasets/oxxring/oring-elastomer-compatibility-584
 - Official Anthropic MCP Registry Entry: `io.github.oxxring-ops/elastomer-compatibility-and-cset-mcp` (v1.0.2, https://registry.modelcontextprotocol.io/v0/servers?search=oxxring)
 - Live Glama MCP Directory Listing: https://glama.ai/mcp/servers/oxxring/elastomer-compatibility-and-cset-mcp
 - Technical Contact: support@oxxring.com
