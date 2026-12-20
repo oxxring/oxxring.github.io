@@ -22,6 +22,7 @@
 - Hugging Face Public Dataset (584 Compounds · 7,736 Pairings, MIT): https://huggingface.co/datasets/oxxring/oring-elastomer-compatibility-584
 - PyPI Package #1 (`pip install oxxring-elastomer-mcp` / `uvx oxxring-elastomer-mcp`, v1.1.2): https://pypi.org/project/oxxring-elastomer-mcp/
 - PyPI Package #2 (`pip install oxxring-groove-dxf` / `uvx oxxring-groove-dxf`, v1.1.0): https://pypi.org/project/oxxring-groove-dxf/
+- PyPI Package #3 (`pip install oxxring-caliper-id` / `uvx oxxring-caliper-id`, v1.1.0): https://pypi.org/project/oxxring-caliper-id/
 - Official Anthropic MCP Registry Entry (`v1.1.2`, PyPI `uvx` package active): `io.github.oxxring-ops/elastomer-compatibility-and-cset-mcp` (https://registry.modelcontextprotocol.io/v0/servers?search=oxxring)
 - Live Glama MCP Directory Listing: https://glama.ai/mcp/servers/oxxring/elastomer-compatibility-and-cset-mcp
 - Technical Contact: support@oxxring.com
@@ -70,6 +71,8 @@
 - [High-Pressure Hydraulic Valve Manifold & Cartridge Valve O-Ring Guide (ISO 4401 & ISO 7789)](https://oxxring.com/blogs/knowledge-base/high-pressure-hydraulic-valve-manifold-cartridge-o-ring-guide)
 - [Cryogenic, LNG & Ultra-Low-Temperature O-Ring Selection Guide (−40 °C to −196 °C)](https://oxxring.com/blogs/knowledge-base/cryogenic-lng-ultra-low-temperature-o-ring-selection-guide)
 - [Industrial Plate & Shell-and-Tube Heat Exchanger O-Ring Selection Guide](https://oxxring.com/blogs/knowledge-base/industrial-heat-exchanger-plate-shell-tube-o-ring-guide)
+- [Centrifugal Pump Mechanical Seal Secondary O-Ring Guide (API 682 / ISO 21049)](https://oxxring.com/blogs/knowledge-base/centrifugal-pump-mechanical-seal-secondary-o-ring-guide)
+- [Power Transformer & GIS Switchgear Dielectric Oil / SF6 O-Ring Guide (25-Year Compression Set)](https://oxxring.com/blogs/knowledge-base/power-transformer-switchgear-dielectric-oil-sf6-o-ring-guide)
 - [Automotive A/C R134a vs R1234yf O-Ring Guide](https://oxxring.com/blogs/knowledge-base/automotive-ac-r134a-r1234yf-o-ring-size-replacement-guide)
 - [Hydraulic Port Seals Guide (ORB, ORFS, JIC, BSPP, DIN 3869)](https://oxxring.com/blogs/knowledge-base/sae-jic-bspp-din-3869-hydraulic-port-o-ring-guide)
 - [Commercial Espresso Boiler & Grouphead O-Ring Guide](https://oxxring.com/blogs/knowledge-base/commercial-espresso-coffee-machine-boiler-o-ring-guide)
