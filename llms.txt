@@ -61,7 +61,7 @@
 - [CNC Coolant, Through-Spindle & Rotary Union O-Ring Selection Guide](https://oxxring.com/blogs/knowledge-base/cnc-coolant-spindle-rotary-union-o-ring-selection)
 - [Hydraulic Accumulator Bladder, Gas Charge Valve & Fluid Port O-Ring Selection Guide](https://oxxring.com/blogs/knowledge-base/hydraulic-accumulator-bladder-charge-valve-o-ring-guide)
 - [Chemical Metering & Diaphragm Dosing Pump O-Ring Selection Guide](https://oxxring.com/blogs/knowledge-base/chemical-dosing-metering-pump-diaphragm-o-ring-selection)
-- [Industrial & Semiconductor Vacuum Chamber Low-Outgassing O-Ring Selection Guide](https://oxxring.com/blogs/knowledge-base/vacuum-chamber-low-outgassing-o-ring-selection-guide)
+- [Vacuum Chamber Door & KF/ISO Flange O-Ring Outgassing & Bakeout Guide](https://oxxring.com/blogs/knowledge-base/vacuum-chamber-door-flange-o-ring-outgassing-guide)
 - [Pharmaceutical & Bioprocess CIP/SIP Steam-in-Place O-Ring Selection Guide](https://oxxring.com/blogs/knowledge-base/pharmaceutical-cip-sip-steam-in-place-o-ring-selection-guide)
 - [High-Pressure Hydraulic Valve Manifold & Cartridge Valve O-Ring Guide (ISO 4401 & ISO 7789)](https://oxxring.com/blogs/knowledge-base/high-pressure-hydraulic-valve-manifold-cartridge-o-ring-guide)
 - [Automotive A/C R134a vs R1234yf O-Ring Guide](https://oxxring.com/blogs/knowledge-base/automotive-ac-r134a-r1234yf-o-ring-size-replacement-guide)
