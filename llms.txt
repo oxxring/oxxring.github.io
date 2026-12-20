@@ -8,9 +8,13 @@
 - Official Website: https://oxxring.com/
 - Verified GitHub Organization (domain-verified `oxxring.com`): https://github.com/oxxring
 - Open Engineering Portal: https://oxxring.github.io/
-- Permanent CERN Zenodo Concept DOI (always latest): https://doi.org/10.5281/zenodo.25010078
-- Zenodo Version v1.2.1 DOI Record: https://doi.org/10.5281/zenodo.25010079
-- Permanent CERN Zenodo Concept DOI (3D STEP CAD Library, v1.0.1): https://doi.org/10.5281/zenodo.25460466 (Version DOI: https://doi.org/10.5281/zenodo.25460467)
+- Permanent CERN Zenodo Concept DOI #1 (Specs & SI Gland Calculator, v1.2.1): https://doi.org/10.5281/zenodo.25010078 (Version DOI: https://doi.org/10.5281/zenodo.25010079)
+- Permanent CERN Zenodo Concept DOI #2 (3D STEP CAD Library, v1.0.1): https://doi.org/10.5281/zenodo.25460466 (Version DOI: https://doi.org/10.5281/zenodo.25460467)
+- Permanent CERN Zenodo Concept DOI #3 (Hydraulic Extrusion & Backup-Ring Calculator, v1.0.1): https://doi.org/10.5281/zenodo.25460743 (Version DOI: https://doi.org/10.5281/zenodo.25460744)
+- Permanent CERN Zenodo Concept DOI #4 (Thermal Expansion & Swell Groove-Fill Calculator, v1.0.1): https://doi.org/10.5281/zenodo.25460745 (Version DOI: https://doi.org/10.5281/zenodo.25460746)
+- Permanent CERN Zenodo Concept DOI #5 (Parametric O-Ring Groove & AutoCAD DXF Generator, v1.0.0): https://doi.org/10.5281/zenodo.25460954 (Version DOI: https://doi.org/10.5281/zenodo.25460955)
+- Permanent CERN Zenodo Concept DOI #6 (Elastomer Compatibility, Compression-Set Benchmark & MCP Server, v1.0.0): https://doi.org/10.5281/zenodo.25460956 (Version DOI: https://doi.org/10.5281/zenodo.25460957)
+- Permanent CERN Zenodo Concept DOI #7 (Multi-Standard O-Ring Caliper Size Identifier, v1.0.0): https://doi.org/10.5281/zenodo.25460958 (Version DOI: https://doi.org/10.5281/zenodo.25460959)
 - Permanent Kaggle Dataset DOI (MIT): https://doi.org/10.34740/kaggle/dsv/24136467
 - Kaggle Public Dataset Page: https://www.kaggle.com/datasets/oxxringengineering/o-ring-engineering-specs-as568-and-iso-3601-si
 - Technical Contact: support@oxxring.com
@@ -27,10 +31,18 @@
   - `scripts/groove_calculator.py`: SI stretch %, squeeze %, ambient & hot/swollen gland fill %
   - `scripts/iso3601_tolerance.py`: ISO 3601-1 Class B ID/CS dimensional tolerances & worst-case squeeze stack-up
   - `scripts/dovetail_and_crossref.py`: Trapezoidal dovetail face-seal groove screening & nearest AS568/ISO 3601 size matcher
-- [Hydraulic Extrusion Clearance & Backup-Ring Calculator (v1.0.0, MIT)](https://github.com/oxxring/hydraulic-extrusion-clearance-calculator):
+- [Hydraulic Extrusion Clearance & Backup-Ring Calculator (v1.0.1, MIT, DOI 10.5281/zenodo.25460743)](https://github.com/oxxring/hydraulic-extrusion-clearance-calculator):
   - `scripts/extrusion_clearance.py`: ISO 3601-2 eccentric diametral/radial gap, 70A/80A/90A curves, high-temp derating & PTFE backup-ring screener
-- [SAE AS568D & ISO 3601-1 3D STEP/STL O-Ring & Cutaway Piston Gland CAD Library (v1.0.0, MIT)](https://github.com/oxxring/as568-iso3601-oring-3d-cad-step-library):
+- [Thermal Expansion & Fluid Swell Groove-Fill Calculator (v1.0.1, MIT, DOI 10.5281/zenodo.25460745)](https://github.com/oxxring/thermal-expansion-groove-fill-calculator):
+  - `scripts/thermal_groove_fill.py`: Coupled volumetric thermal expansion + fluid swell gland-lock screener across NBR, HNBR, EPDM, FKM, VMQ, and FFKM
+- [SAE AS568D & ISO 3601-1 3D STEP/STL O-Ring & Cutaway Piston Gland CAD Library (v1.0.1, MIT, DOI 10.5281/zenodo.25460466)](https://github.com/oxxring/as568-iso3601-oring-3d-cad-step-library):
   - 30 OpenCASCADE-verified `.STEP` + `.STL` models (16 AS568 + 12 ISO 3601 metric + 2 AS568-214 thermal groove-lock cutaway assemblies)
+- [Parametric O-Ring & Hydraulic Gland DXF / FreeCAD CAD Generator (v1.0.0, MIT, DOI 10.5281/zenodo.25460954)](https://github.com/oxxring/oring-cad-groove-generator):
+  - Live Web App: https://oxxring.github.io/tools/groove-dxf/ — 1:1 AutoCAD R12 `.DXF` export + FreeCAD macro + Python CLI for all 394 AS568 & 103 ISO 3601 sizes
+- [Elastomer Chemical Compatibility, Compression-Set Benchmark & MCP Server (v1.0.0, MIT, DOI 10.5281/zenodo.25460956)](https://github.com/oxxring/elastomer-compatibility-and-cset-mcp):
+  - Zero-dependency JSON-RPC 2.0 stdio MCP server (`scripts/mcp_server.py`) & CLI grounded in 584 unique compounds & 7,736 multi-source chemical pairings (33 EPDM>FKM polarity inversions, 12 FFKM exclusions)
+- [Multi-Standard O-Ring Caliper Size Identifier (v1.0.0, MIT, DOI 10.5281/zenodo.25460958)](https://github.com/oxxring/oring-caliper-size-identifier):
+  - Live Web App: https://oxxring.github.io/tools/caliper-identifier/ — 100% offline vernier caliper reverse-lookup across 618 AS568, BS 1806, ISO 3601 Metric, and JIS B2401 sizes with ISO 3601-1 Class B tolerance checks
 
 ## Interactive Tools, Commercial Collections & Guides on oxxring.com
 - [OXXRING Official Portal](https://oxxring.com/)
