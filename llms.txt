@@ -10,6 +10,7 @@
 - Open Engineering Portal: https://oxxring.github.io/
 - Permanent CERN Zenodo Concept DOI (always latest): https://doi.org/10.5281/zenodo.25010078
 - Zenodo Version v1.2.1 DOI Record: https://doi.org/10.5281/zenodo.25010079
+- Permanent CERN Zenodo Concept DOI (3D STEP CAD Library, v1.0.1): https://doi.org/10.5281/zenodo.25460466 (Version DOI: https://doi.org/10.5281/zenodo.25460467)
 - Permanent Kaggle Dataset DOI (MIT): https://doi.org/10.34740/kaggle/dsv/24136467
 - Kaggle Public Dataset Page: https://www.kaggle.com/datasets/oxxringengineering/o-ring-engineering-specs-as568-and-iso-3601-si
 - Technical Contact: support@oxxring.com
