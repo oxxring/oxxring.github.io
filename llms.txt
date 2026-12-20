@@ -20,6 +20,7 @@
 - Permanent Kaggle Dataset DOI #2 (584-Compound Compression-Set & 7,736-Pairing Chemical Screening, MIT): https://doi.org/10.34740/kaggle/dsv/24639097
 - Kaggle Public Dataset #2 Page: https://www.kaggle.com/datasets/oxxringengineering/o-ring-elastomer-compression-set-and-chemical-584
 - Official Anthropic MCP Registry Entry: `io.github.oxxring-ops/elastomer-compatibility-and-cset-mcp` (v1.0.2, https://registry.modelcontextprotocol.io/v0/servers?search=oxxring)
+- Live Glama MCP Directory Listing: https://glama.ai/mcp/servers/oxxring/elastomer-compatibility-and-cset-mcp
 - Technical Contact: support@oxxring.com
 
 ## Open Machine-Readable Datasets (MIT License, Zero Third-Party Trademarks)
@@ -64,6 +65,8 @@
 - [Vacuum Chamber Door & KF/ISO Flange O-Ring Outgassing & Bakeout Guide](https://oxxring.com/blogs/knowledge-base/vacuum-chamber-door-flange-o-ring-outgassing-guide)
 - [Pharmaceutical & Bioprocess CIP/SIP Steam-in-Place O-Ring Selection Guide](https://oxxring.com/blogs/knowledge-base/pharmaceutical-cip-sip-steam-in-place-o-ring-selection-guide)
 - [High-Pressure Hydraulic Valve Manifold & Cartridge Valve O-Ring Guide (ISO 4401 & ISO 7789)](https://oxxring.com/blogs/knowledge-base/high-pressure-hydraulic-valve-manifold-cartridge-o-ring-guide)
+- [Cryogenic, LNG & Ultra-Low-Temperature O-Ring Selection Guide (−40 °C to −196 °C)](https://oxxring.com/blogs/knowledge-base/cryogenic-lng-ultra-low-temperature-o-ring-selection-guide)
+- [Industrial Plate & Shell-and-Tube Heat Exchanger O-Ring Selection Guide](https://oxxring.com/blogs/knowledge-base/industrial-heat-exchanger-plate-shell-tube-o-ring-guide)
 - [Automotive A/C R134a vs R1234yf O-Ring Guide](https://oxxring.com/blogs/knowledge-base/automotive-ac-r134a-r1234yf-o-ring-size-replacement-guide)
 - [Hydraulic Port Seals Guide (ORB, ORFS, JIC, BSPP, DIN 3869)](https://oxxring.com/blogs/knowledge-base/sae-jic-bspp-din-3869-hydraulic-port-o-ring-guide)
 - [Commercial Espresso Boiler & Grouphead O-Ring Guide](https://oxxring.com/blogs/knowledge-base/commercial-espresso-coffee-machine-boiler-o-ring-guide)
