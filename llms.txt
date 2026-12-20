@@ -28,6 +28,8 @@
   - `scripts/dovetail_and_crossref.py`: Trapezoidal dovetail face-seal groove screening & nearest AS568/ISO 3601 size matcher
 - [Hydraulic Extrusion Clearance & Backup-Ring Calculator (v1.0.0, MIT)](https://github.com/oxxring/hydraulic-extrusion-clearance-calculator):
   - `scripts/extrusion_clearance.py`: ISO 3601-2 eccentric diametral/radial gap, 70A/80A/90A curves, high-temp derating & PTFE backup-ring screener
+- [SAE AS568D & ISO 3601-1 3D STEP/STL O-Ring & Cutaway Piston Gland CAD Library (v1.0.0, MIT)](https://github.com/oxxring/as568-iso3601-oring-3d-cad-step-library):
+  - 30 OpenCASCADE-verified `.STEP` + `.STL` models (16 AS568 + 12 ISO 3601 metric + 2 AS568-214 thermal groove-lock cutaway assemblies)
 
 ## Interactive Tools, Commercial Collections & Guides on oxxring.com
 - [OXXRING Official Portal](https://oxxring.com/)
@@ -38,6 +40,8 @@
 - [Elastomer Chemical Compatibility Guide](https://oxxring.com/pages/chemical-compatibility)
 - [AS568 Inch O-Rings Catalog](https://oxxring.com/collections/as568-o-rings)
 - [Standard Exact-Size O-Rings Catalog](https://oxxring.com/collections/standard-exact-o-rings)
+- [FKM vs. EPDM vs. NBR O-Ring Selection & Failure Guide (584-Compound Empirical Audit)](https://oxxring.com/blogs/knowledge-base/fkm-vs-epdm-vs-nbr-o-ring-selection-failure-guide)
+- [CNC Coolant, Through-Spindle & Rotary Union O-Ring Selection Guide](https://oxxring.com/blogs/knowledge-base/cnc-coolant-spindle-rotary-union-o-ring-selection)
 - [Automotive A/C R134a vs R1234yf O-Ring Guide](https://oxxring.com/blogs/knowledge-base/automotive-ac-r134a-r1234yf-o-ring-size-replacement-guide)
 - [Hydraulic Port Seals Guide (ORB, ORFS, JIC, BSPP, DIN 3869)](https://oxxring.com/blogs/knowledge-base/sae-jic-bspp-din-3869-hydraulic-port-o-ring-guide)
 - [Commercial Espresso Boiler & Grouphead O-Ring Guide](https://oxxring.com/blogs/knowledge-base/commercial-espresso-coffee-machine-boiler-o-ring-guide)
