@@ -23,6 +23,8 @@
 - PyPI Package #1 (`pip install oxxring-elastomer-mcp` / `uvx oxxring-elastomer-mcp`, v1.1.2): https://pypi.org/project/oxxring-elastomer-mcp/
 - PyPI Package #2 (`pip install oxxring-groove-dxf` / `uvx oxxring-groove-dxf`, v1.1.0): https://pypi.org/project/oxxring-groove-dxf/
 - PyPI Package #3 (`pip install oxxring-caliper-id` / `uvx oxxring-caliper-id`, v1.1.0): https://pypi.org/project/oxxring-caliper-id/
+- PyPI Package #4 (`pip install oxxring-extrusion-calc` / `uvx oxxring-extrusion-calc`, v1.1.0): https://pypi.org/project/oxxring-extrusion-calc/
+- PyPI Package #5 (`pip install oxxring-thermal-fill` / `uvx oxxring-thermal-fill`, v1.1.0): https://pypi.org/project/oxxring-thermal-fill/
 - Official Anthropic MCP Registry Entry (`v1.1.2`, PyPI `uvx` package active): `io.github.oxxring-ops/elastomer-compatibility-and-cset-mcp` (https://registry.modelcontextprotocol.io/v0/servers?search=oxxring)
 - Live Glama MCP Directory Listing: https://glama.ai/mcp/servers/oxxring/elastomer-compatibility-and-cset-mcp
 - Technical Contact: support@oxxring.com
