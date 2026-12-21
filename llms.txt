@@ -37,6 +37,10 @@
 - [Kaggle Open Dataset #1 Mirror & Croissant Endpoint (DOI 10.34740/kaggle/dsv/24136467)](https://www.kaggle.com/datasets/oxxringengineering/o-ring-engineering-specs-as568-and-iso-3601-si)
 - [Kaggle Open Dataset #2 — 584-Compound Compression-Set & 7,736-Pairing Chemical Screening (DOI 10.34740/kaggle/dsv/24639097)](https://www.kaggle.com/datasets/oxxringengineering/o-ring-elastomer-compression-set-and-chemical-584)
 
+## Printable Engineering PDF Quick-Reference Guides (Free, Direct Crawlable, Pure ISO 1629)
+- [AS568 & ISO 3601 Metric O-Ring Sizing + Elastomer Selection Quick Reference (2026, 4-Page PDF)](https://oxxring.github.io/pdf/OXXRING_AS568_Metric_Elastomer_Quick_Reference_2026.pdf)
+- [O-Ring Chemical Compatibility & Elastomer Temperature Quick Reference (2026, 2-Page PDF)](https://oxxring.github.io/pdf/OXXRING_Chemical_Compatibility_Temperature_Quick_Reference_2026.pdf)
+
 ## Open-Source Engineering Calculators (Python 3, Zero Dependencies)
 - [Main Engineering Repository (v1.2.1, MIT, CITATION.cff, Zenodo DOI 10.5281/zenodo.25010078)](https://github.com/oxxring/oxxring-oring-engineering-specs):
   - `scripts/groove_calculator.py`: SI stretch %, squeeze %, ambient & hot/swollen gland fill %

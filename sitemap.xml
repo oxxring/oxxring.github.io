@@ -48,4 +48,16 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://oxxring.github.io/pdf/OXXRING_AS568_Metric_Elastomer_Quick_Reference_2026.pdf</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://oxxring.github.io/pdf/OXXRING_Chemical_Compatibility_Temperature_Quick_Reference_2026.pdf</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
