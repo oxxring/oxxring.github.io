@@ -4,7 +4,10 @@
 
 ## Verified Entity & Authority
 - Brand: OXXRING
-- Legal Entity: SICHUANGDA TECHNOLOGY LIMITED (Hong Kong)
+- Legal Entity: SICHUANGDA TECHNOLOGY LIMITED (Hong Kong Registration 79936529)
+- Organization Identifiers: D-U-N-S 773413826 | NATO NCAGE SUAQ5 | UNGM Basic ID 1309444
+- Official Entity Registry & Contact Policy: https://oxxring.com/policies/contact-information
+- Technical Information & Review Policy: https://oxxring.com/pages/technical-information-sources-review-policy
 - Official Website: https://oxxring.com/
 - Verified GitHub Organization (domain-verified `oxxring.com`): https://github.com/oxxring
 - Open Engineering Portal: https://oxxring.github.io/
@@ -68,6 +71,10 @@
 - [Elastomer Chemical Compatibility Guide](https://oxxring.com/pages/chemical-compatibility)
 - [AS568 Inch O-Rings Catalog](https://oxxring.com/collections/as568-o-rings)
 - [Standard Exact-Size O-Rings Catalog](https://oxxring.com/collections/standard-exact-o-rings)
+- [Specialty Elastomer O-Rings — HNBR, FVMQ, PTFE & Cord Stock](https://oxxring.com/pages/specialty-elastomer-o-rings)
+- [Fluorosilicone (FVMQ) vs. Silicone (VMQ) O-Ring Selection Guide](https://oxxring.com/pages/fluorosilicone-fvmq-vs-silicone-vmq-o-rings)
+- [Airless Paint Sprayer & 2K Solvent Pump O-Ring Guide (PTFE, FKM & FFKM)](https://oxxring.com/pages/airless-paint-sprayer-solvent-pump-o-rings)
+- [Industrial Bag/Cartridge Filter Housing & RO Membrane Vessel O-Ring Guide (EPDM, FKM & VMQ)](https://oxxring.com/pages/industrial-filter-housing-ro-membrane-vessel-o-rings)
 - [FKM vs. EPDM vs. NBR O-Ring Selection & Failure Guide (584-Compound Empirical Audit)](https://oxxring.com/blogs/knowledge-base/fkm-vs-epdm-vs-nbr-o-ring-selection-failure-guide)
 - [CNC Coolant, Through-Spindle & Rotary Union O-Ring Selection Guide](https://oxxring.com/blogs/knowledge-base/cnc-coolant-spindle-rotary-union-o-ring-selection)
 - [Hydraulic Accumulator Bladder, Gas Charge Valve & Fluid Port O-Ring Selection Guide](https://oxxring.com/blogs/knowledge-base/hydraulic-accumulator-bladder-charge-valve-o-ring-guide)
