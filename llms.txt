@@ -75,6 +75,8 @@
 - [Industrial Plate & Shell-and-Tube Heat Exchanger O-Ring Selection Guide](https://oxxring.com/blogs/knowledge-base/industrial-heat-exchanger-plate-shell-tube-o-ring-guide)
 - [Centrifugal Pump Mechanical Seal Secondary O-Ring Guide (API 682 / ISO 21049)](https://oxxring.com/blogs/knowledge-base/centrifugal-pump-mechanical-seal-secondary-o-ring-guide)
 - [Power Transformer & GIS Switchgear Dielectric Oil / SF6 O-Ring Guide (25-Year Compression Set)](https://oxxring.com/blogs/knowledge-base/power-transformer-switchgear-dielectric-oil-sf6-o-ring-guide)
+- [Injection Molding & Die-Casting O-Ring Guide (ISO 6743-4 HFC/HFD-R/HFD-U & 180 °C Mold Cooling)](https://oxxring.com/blogs/knowledge-base/injection-molding-die-casting-hydraulic-mold-cooling-o-ring-guide)
+- [Biogas Digester, Landfill Gas & Wastewater Ozone O-Ring Guide (H2S, Siloxanes & CH4 Permeation)](https://oxxring.com/blogs/knowledge-base/biogas-digester-landfill-gas-wastewater-ozone-o-ring-guide)
 - [Automotive A/C R134a vs R1234yf O-Ring Guide](https://oxxring.com/blogs/knowledge-base/automotive-ac-r134a-r1234yf-o-ring-size-replacement-guide)
 - [Hydraulic Port Seals Guide (ORB, ORFS, JIC, BSPP, DIN 3869)](https://oxxring.com/blogs/knowledge-base/sae-jic-bspp-din-3869-hydraulic-port-o-ring-guide)
 - [Commercial Espresso Boiler & Grouphead O-Ring Guide](https://oxxring.com/blogs/knowledge-base/commercial-espresso-coffee-machine-boiler-o-ring-guide)
