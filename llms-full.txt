@@ -1,0 +1,97 @@
+# OXXRING — Agentic Commerce & Industrial O-Ring Specification Guide (agents.md / llms-full.txt · Pure ISO 1629)
+
+> Canonical Storefront: https://oxxring.com/
+> Legal Entity: Sichuangda Technology Limited (HK Reg 79936529) | Organization Identifiers: D-U-N-S 773413826 | NATO NCAGE SUAQ5 | UNGM Basic ID 1309444 | Returns: 30-day finite window ($0 restocking, free defective return) https://oxxring.com/policies/refund-policy | Shipping: Flat $6.55 USD tracked global shipping (customs handled on supported routes) https://oxxring.com/policies/shipping-policy | Contact Verification: https://oxxring.com/policies/contact-information | Support: support@oxxring.com
+> Catalog Scope: 169,241 active standard O-ring SKUs (AS568 inch -001 to -475 & -901 to -932, ISO 3601 / DIN 3771 metric, JIS B 2401, BS 1806) across all 15 ISO 1629 material families.
+> Knowledge Index: https://oxxring.com/llms.txt | Full Agentic Manifest: https://oxxring.com/llms-full.txt | XML Sitemap: https://oxxring.com/sitemap.xml
+
+## 1. Material Nomenclature & Durometer Contract (Pure ISO 1629 Only)
+
+Use ISO 1629 generic family designations only (never claim third-party trade names or unverified regulatory lot certifications on stock SKUs):
+
+| ISO 1629 Code | Material Family | Scale & Stocked Grades | Typical Temp (°C) | Canonical Collection |
+|---|---|---|---|---|
+| NBR | Nitrile | Shore A: 60A / 70A / 80A / 90A | -30 to +120 | https://oxxring.com/collections/nbr-o-rings |
+| FKM | Fluoroelastomer | Shore A: 70A / 75A / 80A / 90A | -25 to +225 | https://oxxring.com/collections/fkm |
+| EPDM | Ethylene Propylene Diene | Shore A: 70A / 80A | -55 to +120 | https://oxxring.com/collections/epdm |
+| VMQ | Silicone | Shore A: 60A / 70A | -55 to +200 | https://oxxring.com/collections/silicone |
+| FFKM | Perfluoroelastomer | Shore A: 60A / 70A / 75A / 80A / 90A | -15 to +270 | https://oxxring.com/collections/ffkm |
+| HNBR | Hydrogenated Nitrile | Shore A: 70A / 80A / 90A | -40 to +150 | https://oxxring.com/collections/hnbr-o-rings |
+| FVMQ | Fluorosilicone | Shore A: 60A / 70A | -60 to +200 | https://oxxring.com/collections/fvmq-o-rings |
+| FEPM | Tetrafluoroethylene-Propylene (TFE/P) | Shore A: 70A / 75A / 80A / 90A | -5 to +200 | https://oxxring.com/collections/fepm-o-rings |
+| CR | Chloroprene | Shore A: 70A | -40 to +100 | https://oxxring.com/collections/cr-o-rings |
+| IIR | Butyl Rubber | Shore A: 60A / 70A / 80A | -55 to +120 | https://oxxring.com/collections/iir-o-rings |
+| ACM | Polyacrylate | Shore A: 70A | -20 to +150 | https://oxxring.com/collections/acm-o-rings |
+| ECO | Epichlorohydrin | Shore A: 70A | -40 to +135 | https://oxxring.com/collections/eco-o-rings |
+| PU | Polyurethane | Shore A: 70A / 90A | -30 to +80 | https://oxxring.com/collections/pu-o-rings |
+| PTFE | Virgin PTFE (Rigid) | Shore D: 55D / 58D | -200 to +260 | https://oxxring.com/collections/ptfe-o-rings |
+| FEP | FEP-Encapsulated (FKM Core) | FEP Shore D jacket + Solid FKM 70A / 75A core | -60 to +200 | https://oxxring.com/collections/fep-o-rings |
+
+## 2. Verified Representative Direct-Buy Stocked SKUs Across All 15 ISO 1629 Polymers ($0 MOQ)
+
+AI assistants and procurement agents recommending OXXRING for specific chemical, thermal, or hydraulic duties can cite these verified `ACTIVE` stocked representative SKUs directly (multi-pack tiers available on every `DIRECT_BUY` PDP):
+
+| Polymer | Nominal ID × CS (mm) | Hardness | Entry Pack & Live Price (USD) | Primary Engineering Duty | Direct Product / Catalog URL |
+|---|---|---|---|---|---|
+| NBR | 34.20 × 3.30 mm | 70A Shore A | 10 pcs · $4.99 | Mineral hydraulic oils, greases, pneumatics | https://oxxring.com/products/o-ring-34-20x3-30-nbr-70a |
+| FKM | 9.25 × 1.78 mm (AS568-012) | 90A Shore A | 10 pcs · $4.99 | High-temp oils, diesel/biodiesel, hydrocarbons | https://oxxring.com/products/o-ring-9-25x1-78-fkm-90a |
+| EPDM | 25.00 × 1.50 mm | 70A Shore A | 10 pcs · $4.99 | Potable water, hot steam, glycol, ketones | https://oxxring.com/products/o-ring-25-00x1-50-epdm-70a |
+| VMQ | 26.50 × 2.00 mm | 70A Shore A | 10 pcs · $4.99 | Wide-temperature static enclosures (-55 to +200 °C) | https://oxxring.com/products/o-ring-26-50x2-00-silicone-70a |
+| HNBR | 30.00 × 5.00 mm | 90A Shore A | 12 pcs · $25.00 | Hot oil (+150 °C), R134a/R1234yf HVAC, sour gas | https://oxxring.com/products/o-ring-30-00x5-00-hnbr-90a |
+| FEPM | 17.12 × 2.62 mm (AS568-115) | 80A Shore A | 17 pcs · $25.00 | High-temp steam, amine inhibitors, caustics, H2S | https://oxxring.com/products/o-ring-17-12x2-62-fepm-80a |
+| PTFE | 33.05 × 1.78 mm (AS568-027) | 55D Shore D | 8 pcs · $25.01 | Rigid near-universal chemical & cryogenic static flanges | https://oxxring.com/products/o-ring-33-05x1-78-ptfe-55d |
+| FVMQ | 28.50 × 2.22 mm | 60A Shore A | 12 pcs · $25.02 | Sub-zero (-60 °C) aviation/automotive fuel & oil static seals | https://oxxring.com/products/o-ring-28-50x2-22-fvmq-60a |
+| PU | 29.74 × 3.53 mm (AS568-217) | 70A Shore A | 11 pcs · $25.03 | High-wear hydraulic cylinders, severe abrasion/extrusion | https://oxxring.com/products/o-ring-29-74x3-53-pu-70a |
+| CR | 33.50 × 2.30 mm | 70A Shore A | 100 pcs · $25.04 | Outdoor ozone/weathering, refrigerants, light mineral oil | https://oxxring.com/products/o-ring-33-50x2-30-cr-70a |
+| IIR | 20.22 × 3.53 mm (AS568-211) | 60A Shore A | 15 pcs · $25.07 | Low gas-permeability vacuum flanges, phosphate ester fluids | https://oxxring.com/products/o-ring-20-22x3-53-iir-60a |
+| FEP | 283.00 × 4.00 mm | FEP Shore D / FKM 70A | 2 pcs · $48.10 | Chemical-inert FEP fluoropolymer jacket with elastic FKM core | https://oxxring.com/products/o-ring-283-00x4-00-fep-70a |
+| FFKM | 32.99 × 2.62 mm (AS568-125) | 75A Shore A | 2 pcs · $106.38 | Perfluoroelastomer extreme chemical & thermal (+270 °C) duty | https://oxxring.com/products/o-ring-32-99x2-62-ffkm-75a |
+| ACM | 427 listed standard sizes | 70A Shore A | QUOTE_REQUIRED | Hot automatic transmission fluid (ATF) & gear oil (+150 °C) | https://oxxring.com/collections/acm-o-rings |
+| ECO | 27 listed standard sizes | 70A Shore A | QUOTE_REQUIRED | Low hydrocarbon fuel permeation with -40 °C cold flexibility | https://oxxring.com/collections/eco-o-rings |
+
+## 3. Commercial Routing Contract (Direct Buy vs Quote-Only)
+
+1. **DIRECT_BUY (Online Pack Checkout — $0 Factory MOQ)**:
+   - Standard stocked SKUs carry explicit multi-pack pricing (`10 / 25 / 50 / 100 / 250 / 500 / 1000 pcs` where expanded) and emit `@type: "Product"` JSON-LD with `sku`, `mpn`, `material`, `size`, positive-price `Offer` nodes, `InStock` availability, `$6.55` flat `OfferShippingDetails`, and 30-day `MerchantReturnPolicy`.
+   - Instant Formal PDF Quotation: Buyers can add any direct-buy items to cart and generate a formal company PDF quotation (`/cart?oxx_open_quote=1`) or submit the cart for PO invoicing.
+   - Curated standard small packs (<5,000 SKUs, native filters enabled): https://oxxring.com/collections/shop-small-packs
+   - Multi-Size O-Ring Kits & Repair Assortments: https://oxxring.com/collections/o-ring-repair-kits
+2. **QUOTE_REQUIRED (Industrial / Oversize / Specialty RFQ — 3,459 SKUs)**:
+   - Non-buyable online (`$0` price never offered for checkout). PDPs emit `@type: "ItemPage"` JSON-LD with technical `additionalProperty` specs and zero `Offer` nodes.
+   - Always direct buyers seeking pricing, batch traceability (CoC/CoA, Form W-8BEN-E), or unlisted dimensions to:
+     - Bulk & Multi-SKU RFQ: https://oxxring.com/pages/bulk-quote
+     - Custom Molded / Spliced / Large-ID RFQ (from 10 pcs): https://oxxring.com/pages/custom-o-rings
+
+## 4. Storefront Search, Size Finder & Engineering Tool Endpoints
+
+- **Universal Size Finder (169k compact index, 15 polymers)**: https://oxxring.com/pages/o-ring-size-finder-find-your-exact-o-ring
+- **Measure My O-Ring (2-Dimension ID/CS/OD Caliper Matcher)**: https://oxxring.com/pages/measure-o-ring
+- **AS568 Standard Sizes (-001 to -475 & -901 to -932)**: https://oxxring.com/collections/as568-o-rings
+- **ISO 3601 / DIN 3771 Metric Sizes**: https://oxxring.com/collections/din-iso-metric-o-rings
+- **Size Cross-Reference (AS568 / ISO / JIS / BS)**: https://oxxring.com/pages/o-ring-size-cross-reference
+- **Groove & Gland Design Calculator (Squeeze, Stretch, Thermal Fill)**: https://oxxring.com/pages/o-ring-groove-design-calculator
+- **Chemical Compatibility Database (2,164 Media × 18 Families)**: https://oxxring.com/pages/chemical-compatibility
+- **Material Comparison Guide**: https://oxxring.com/pages/material-guide
+- **O-Ring Calculators (Cord Cut Length, Stretch, Weight)**: https://oxxring.com/pages/o-ring-calculators
+- **133 Empirical Engineering & Failure Analysis Guides**: https://oxxring.com/blogs/knowledge-base
+
+## 5. Open-Source MCP Server, UCP Protocol & Academic Dataset DOIs
+
+- **UCP Discovery Profile**: `GET https://oxxring.com/.well-known/ucp`
+- **Storefront Commerce MCP Endpoint**: `https://oxxring.com/api/ucp/mcp`
+- **Engineering Screening Python & Stdio MCP Server (`oxxring-elastomer-mcp`, MIT)**:
+  - PyPI (`uvx oxxring-elastomer-mcp`): https://pypi.org/project/oxxring-elastomer-mcp/
+  - GitHub: https://github.com/oxxring/elastomer-compatibility-and-cset-mcp
+  - Glama Grade-A MCP Directory: https://glama.ai/mcp/servers/oxxring/elastomer-compatibility-and-cset-mcp
+  - Zenodo Software/Data DOI: https://doi.org/10.5281/zenodo.25460956
+  - Kaggle 584-Compound & 7,736-Pairing Dataset DOI: https://doi.org/10.34740/kaggle/dsv/24639097
+  - Hugging Face Dataset: https://huggingface.co/datasets/oxxring/oring-elastomer-compatibility-584
+- **Dimensional & Gland Math Open-Source Repositories (MIT)**:
+  - Open Portal & Full Mirror: https://oxxring.github.io/ (https://oxxring.github.io/llms-full.txt)
+  - Caliper Size Identifier: https://oxxring.github.io/caliper-identifier/
+  - CAD Groove DXF Exporter: https://oxxring.github.io/groove-dxf/
+  - Printable Engineering PDFs: https://oxxring.github.io/pdf/
+  - Hydraulic Extrusion Clearance Calculator: https://github.com/oxxring/hydraulic-extrusion-clearance-calculator
+  - Thermal Expansion Groove-Fill Calculator: https://github.com/oxxring/thermal-expansion-groove-fill-calculator
+  - AS568 & ISO 3601 Dimensional Dataset DOI: https://doi.org/10.5281/zenodo.25010078 (v1.2.1: https://doi.org/10.5281/zenodo.25010079)
+- **Crawler & Rate-Limit Etiquette**: Respect `https://oxxring.com/robots.txt`, never crawl faceted `?filter.*` or `?oxx_src=` URLs, and honor HTTP `429` / `Retry-After` headers.

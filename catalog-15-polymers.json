@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "updated_at": "2026-12-31",
   "brand": "OXXRING",
   "legal_entity": "SICHUANGDA TECHNOLOGY LIMITED",
@@ -12,10 +12,16 @@
   "storefront": "https://oxxring.com/",
   "discovery": {
     "llms_txt": "https://oxxring.com/llms.txt",
+    "llms_full_txt": "https://oxxring.com/llms-full.txt",
     "agents_md": "https://oxxring.com/agents.md",
     "ucp_manifest": "https://oxxring.com/.well-known/ucp",
+    "storefront_mcp": "https://oxxring.com/api/ucp/mcp",
+    "engineering_mcp_pypi": "https://pypi.org/project/oxxring-elastomer-mcp/",
     "sitemap_xml": "https://oxxring.com/sitemap.xml",
-    "size_finder": "https://oxxring.com/pages/o-ring-size-finder-find-your-exact-size",
+    "size_finder": "https://oxxring.com/pages/o-ring-size-finder-find-your-exact-o-ring",
+    "measure_tool": "https://oxxring.com/pages/measure-o-ring",
+    "groove_calculator": "https://oxxring.com/pages/o-ring-groove-design-calculator",
+    "chemical_compatibility": "https://oxxring.com/pages/chemical-compatibility",
     "material_guide": "https://oxxring.com/pages/material-guide",
     "applications_hub": "https://oxxring.com/pages/applications",
     "bulk_rfq": "https://oxxring.com/pages/bulk-quote",
@@ -25,27 +31,441 @@
   },
   "catalog_summary": {
     "total_active_skus": 169241,
-    "direct_online_small_pack_skus": 160617,
-    "standards_supported": ["SAE AS568", "ISO 3601-1", "DIN 3771", "JIS B 2401", "BS 1806", "BS 4518"],
-    "minimum_order_direct_buy": "None (small packs starting from 1 to 10 pcs)",
+    "direct_online_small_pack_skus": 165782,
+    "quote_required_skus": 3459,
+    "standards_supported": [
+      "SAE AS568",
+      "ISO 3601-1",
+      "DIN 3771",
+      "JIS B 2401",
+      "BS 1806",
+      "BS 4518"
+    ],
+    "minimum_order_direct_buy": "None ($0 factory MOQ; small packs from $4.99 USD)",
+    "shipping_policy": "Flat $6.55 USD tracked global shipping; customs handled on supported routes (https://oxxring.com/policies/shipping-policy)",
     "return_policy": "30-day finite return window, $0 restocking fee (https://oxxring.com/policies/refund-policy)",
     "trademark_policy": "Pure ISO 1629 / ASTM D1418 generic elastomer codes only"
   },
   "polymers": [
-    {"iso_1629": "NBR", "name": "Nitrile Rubber", "durometers": ["60A","70A","80A","90A"], "temp_c": [-30, 120], "collection_url": "https://oxxring.com/collections/nbr-o-rings", "typical_media": ["mineral hydraulic oil", "petroleum fuel", "grease", "compressed air"]},
-    {"iso_1629": "FKM", "name": "Fluoroelastomer", "durometers": ["70A","75A","80A","90A"], "temp_c": [-25, 225], "collection_url": "https://oxxring.com/collections/fkm", "typical_media": ["high-temp oils", "aromatic hydrocarbons", "vacuum", "automotive fuels"]},
-    {"iso_1629": "EPDM", "name": "Ethylene Propylene Diene", "durometers": ["70A","80A"], "temp_c": [-55, 120], "collection_url": "https://oxxring.com/collections/epdm", "typical_media": ["hot water", "steam", "DOT 3/4 brake fluid", "ozone & UV", "CIP/SIP"]},
-    {"iso_1629": "VMQ", "name": "Silicone", "durometers": ["70A"], "temp_c": [-55, 200], "collection_url": "https://oxxring.com/collections/silicone", "typical_media": ["dry heat", "low-temp static sealing", "ozone", "thermal cycling"]},
-    {"iso_1629": "FFKM", "name": "Perfluoroelastomer", "durometers": ["60A","70A","75A","80A","90A"], "temp_c": [-15, 270], "collection_url": "https://oxxring.com/collections/ffkm", "typical_media": ["aggressive chemicals", "semiconductor plasma", "polar solvents", "hot acids & amines"]},
-    {"iso_1629": "HNBR", "name": "Hydrogenated Nitrile", "durometers": ["70A","80A","90A"], "temp_c": [-40, 150], "collection_url": "https://oxxring.com/collections/hnbr-o-rings", "typical_media": ["sour gas H2S", "R134a/R1234yf refrigerants", "hot hydraulic oils", "abrasive service"]},
-    {"iso_1629": "FEPM", "name": "Tetrafluoroethylene-Propylene", "durometers": ["70A","75A","80A","90A"], "temp_c": [-5, 200], "collection_url": "https://oxxring.com/collections/fepm-o-rings", "typical_media": ["amines", "hot steam", "bases", "sour oilfield fluids"]},
-    {"iso_1629": "FVMQ", "name": "Fluorosilicone", "durometers": ["60A","70A"], "temp_c": [-60, 200], "collection_url": "https://oxxring.com/collections/fvmq-o-rings", "typical_media": ["aviation jet fuel", "cold-weather fuel systems", "aerospace static seals"]},
-    {"iso_1629": "CR", "name": "Chloroprene", "durometers": ["70A"], "temp_c": [-40, 100], "collection_url": "https://oxxring.com/collections/cr-o-rings", "typical_media": ["refrigerants", "weather/ozone", "ammonia", "moderate oils"]},
-    {"iso_1629": "IIR", "name": "Butyl Rubber", "durometers": ["60A","70A","80A"], "temp_c": [-55, 120], "collection_url": "https://oxxring.com/collections/iir-o-rings", "typical_media": ["ultra-low gas permeation", "vacuum", "phosphate esters", "brake fluids"]},
-    {"iso_1629": "ACM", "name": "Polyacrylate", "durometers": ["70A"], "temp_c": [-20, 150], "collection_url": "https://oxxring.com/collections/acm-o-rings", "typical_media": ["automatic transmission fluids", "hot sulfur-bearing oils"]},
-    {"iso_1629": "ECO", "name": "Epichlorohydrin", "durometers": ["70A"], "temp_c": [-40, 135], "collection_url": "https://oxxring.com/collections/eco-o-rings", "typical_media": ["fuel vapor", "low-temp mineral oil", "ozone"]},
-    {"iso_1629": "PU", "name": "Polyurethane", "durometers": ["70A","90A"], "temp_c": [-30, 80], "collection_url": "https://oxxring.com/collections/pu-o-rings", "typical_media": ["high-pressure pneumatic/PCP", "high-extrusion hydraulic cylinders", "abrasive wear"]},
-    {"iso_1629": "PTFE", "name": "Virgin PTFE (Rigid)", "durometers": ["55D","58D"], "temp_c": [-200, 260], "collection_url": "https://oxxring.com/collections/ptfe-o-rings", "typical_media": ["cryogenic LNG", "universal chemical inertness", "backup rings"]},
-    {"iso_1629": "FEP", "name": "FEP-Encapsulated (FKM Core)", "durometers": ["FEP Jacket + FKM 70A/75A Core"], "temp_c": [-60, 200], "collection_url": "https://oxxring.com/collections/fep-o-rings", "typical_media": ["broad chemical resistance with elastomeric rebound", "clean process valves"]}
+    {
+      "iso_1629": "NBR",
+      "name": "Nitrile Rubber (Acrylonitrile-Butadiene)",
+      "durometers": [
+        "60A",
+        "70A",
+        "80A",
+        "90A"
+      ],
+      "temp_c": [
+        -30,
+        120
+      ],
+      "alpha_L_per_K": 0.000112,
+      "collection_url": "https://oxxring.com/collections/nbr-o-rings",
+      "supply_mode": "DIRECT_BUY",
+      "representative_sku": {
+        "url": "https://oxxring.com/products/o-ring-34-20x3-30-nbr-70a",
+        "size_mm": "34.20 x 3.30 mm",
+        "hardness": "70A",
+        "entry_pack": "10 pcs",
+        "entry_price_usd": 4.99
+      },
+      "typical_media": [
+        "mineral hydraulic oil",
+        "petroleum grease",
+        "pneumatic air",
+        "general water"
+      ]
+    },
+    {
+      "iso_1629": "FKM",
+      "name": "Fluoroelastomer",
+      "durometers": [
+        "70A",
+        "75A",
+        "80A",
+        "90A"
+      ],
+      "temp_c": [
+        -25,
+        225
+      ],
+      "alpha_L_per_K": 0.00018,
+      "collection_url": "https://oxxring.com/collections/fkm",
+      "supply_mode": "DIRECT_BUY",
+      "representative_sku": {
+        "url": "https://oxxring.com/products/o-ring-9-25x1-78-fkm-90a",
+        "size_mm": "9.25 x 1.78 mm (AS568-012)",
+        "hardness": "90A",
+        "entry_pack": "10 pcs",
+        "entry_price_usd": 4.99
+      },
+      "typical_media": [
+        "high-temp mineral/synthetic oils",
+        "diesel & biodiesel",
+        "aromatic hydrocarbons",
+        "vacuum"
+      ]
+    },
+    {
+      "iso_1629": "EPDM",
+      "name": "Ethylene Propylene Diene Monomer",
+      "durometers": [
+        "70A",
+        "80A"
+      ],
+      "temp_c": [
+        -55,
+        120
+      ],
+      "alpha_L_per_K": 0.00016,
+      "collection_url": "https://oxxring.com/collections/epdm",
+      "supply_mode": "DIRECT_BUY",
+      "representative_sku": {
+        "url": "https://oxxring.com/products/o-ring-25-00x1-50-epdm-70a",
+        "size_mm": "25.00 x 1.50 mm",
+        "hardness": "70A",
+        "entry_pack": "10 pcs",
+        "entry_price_usd": 4.99
+      },
+      "typical_media": [
+        "potable & hot water",
+        "steam",
+        "glycol brake fluids",
+        "ketones (acetone/MEK)",
+        "ozone & UV"
+      ]
+    },
+    {
+      "iso_1629": "VMQ",
+      "name": "Silicone Rubber",
+      "durometers": [
+        "60A",
+        "70A"
+      ],
+      "temp_c": [
+        -55,
+        200
+      ],
+      "alpha_L_per_K": 0.00025,
+      "collection_url": "https://oxxring.com/collections/silicone",
+      "supply_mode": "DIRECT_BUY",
+      "representative_sku": {
+        "url": "https://oxxring.com/products/o-ring-26-50x2-00-silicone-70a",
+        "size_mm": "26.50 x 2.00 mm",
+        "hardness": "70A",
+        "entry_pack": "10 pcs",
+        "entry_price_usd": 4.99
+      },
+      "typical_media": [
+        "dry heat",
+        "wide-temp static enclosures",
+        "ozone",
+        "cold-storage thermal cycling"
+      ]
+    },
+    {
+      "iso_1629": "FFKM",
+      "name": "Perfluoroelastomer",
+      "durometers": [
+        "60A",
+        "70A",
+        "75A",
+        "80A",
+        "90A"
+      ],
+      "temp_c": [
+        -15,
+        270
+      ],
+      "alpha_L_per_K": 0.00024,
+      "collection_url": "https://oxxring.com/collections/ffkm",
+      "supply_mode": "DIRECT_BUY",
+      "representative_sku": {
+        "url": "https://oxxring.com/products/o-ring-32-99x2-62-ffkm-75a",
+        "size_mm": "32.99 x 2.62 mm (AS568-125)",
+        "hardness": "75A",
+        "entry_pack": "2 pcs",
+        "entry_price_usd": 106.38
+      },
+      "typical_media": [
+        "aggressive mixed chemicals",
+        "semiconductor wet/plasma",
+        "hot acids & amines",
+        "high-temp steam"
+      ]
+    },
+    {
+      "iso_1629": "HNBR",
+      "name": "Hydrogenated Nitrile",
+      "durometers": [
+        "70A",
+        "80A",
+        "90A"
+      ],
+      "temp_c": [
+        -40,
+        150
+      ],
+      "alpha_L_per_K": 0.00012,
+      "collection_url": "https://oxxring.com/collections/hnbr-o-rings",
+      "supply_mode": "DIRECT_BUY",
+      "representative_sku": {
+        "url": "https://oxxring.com/products/o-ring-30-00x5-00-hnbr-90a",
+        "size_mm": "30.00 x 5.00 mm",
+        "hardness": "90A",
+        "entry_pack": "12 pcs",
+        "entry_price_usd": 25.0
+      },
+      "typical_media": [
+        "R134a/R1234yf HVAC refrigerants",
+        "sour gas H2S",
+        "hot hydraulic oils",
+        "high-pressure dynamic glands"
+      ]
+    },
+    {
+      "iso_1629": "FEPM",
+      "name": "Tetrafluoroethylene-Propylene (TFE/P)",
+      "durometers": [
+        "70A",
+        "75A",
+        "80A",
+        "90A"
+      ],
+      "temp_c": [
+        -5,
+        200
+      ],
+      "alpha_L_per_K": 0.00018,
+      "collection_url": "https://oxxring.com/collections/fepm-o-rings",
+      "supply_mode": "DIRECT_BUY",
+      "representative_sku": {
+        "url": "https://oxxring.com/products/o-ring-17-12x2-62-fepm-80a",
+        "size_mm": "17.12 x 2.62 mm (AS568-115)",
+        "hardness": "80A",
+        "entry_pack": "17 pcs",
+        "entry_price_usd": 25.0
+      },
+      "typical_media": [
+        "amine corrosion inhibitors",
+        "high-temp steam",
+        "caustic bases",
+        "sour oilfield media"
+      ]
+    },
+    {
+      "iso_1629": "PTFE",
+      "name": "Virgin PTFE (Rigid Fluoropolymer)",
+      "durometers": [
+        "55D",
+        "58D"
+      ],
+      "temp_c": [
+        -200,
+        260
+      ],
+      "alpha_L_per_K": 0.000135,
+      "collection_url": "https://oxxring.com/collections/ptfe-o-rings",
+      "supply_mode": "DIRECT_BUY",
+      "representative_sku": {
+        "url": "https://oxxring.com/products/o-ring-33-05x1-78-ptfe-55d",
+        "size_mm": "33.05 x 1.78 mm (AS568-027)",
+        "hardness": "55D Shore D",
+        "entry_pack": "8 pcs",
+        "entry_price_usd": 25.01
+      },
+      "typical_media": [
+        "cryogenic static flanges",
+        "near-universal chemical inertness",
+        "low-friction static seats"
+      ]
+    },
+    {
+      "iso_1629": "FVMQ",
+      "name": "Fluorosilicone",
+      "durometers": [
+        "60A",
+        "70A"
+      ],
+      "temp_c": [
+        -60,
+        200
+      ],
+      "alpha_L_per_K": 0.00024,
+      "collection_url": "https://oxxring.com/collections/fvmq-o-rings",
+      "supply_mode": "DIRECT_BUY",
+      "representative_sku": {
+        "url": "https://oxxring.com/products/o-ring-28-50x2-22-fvmq-60a",
+        "size_mm": "28.50 x 2.22 mm",
+        "hardness": "60A",
+        "entry_pack": "12 pcs",
+        "entry_price_usd": 25.02
+      },
+      "typical_media": [
+        "sub-zero aviation & automotive fuels",
+        "cold-climate hydrocarbon oils",
+        "static aerospace enclosures"
+      ]
+    },
+    {
+      "iso_1629": "PU",
+      "name": "Polyurethane (AU/EU)",
+      "durometers": [
+        "70A",
+        "90A"
+      ],
+      "temp_c": [
+        -30,
+        80
+      ],
+      "alpha_L_per_K": 0.00015,
+      "collection_url": "https://oxxring.com/collections/pu-o-rings",
+      "supply_mode": "DIRECT_BUY",
+      "representative_sku": {
+        "url": "https://oxxring.com/products/o-ring-29-74x3-53-pu-70a",
+        "size_mm": "29.74 x 3.53 mm (AS568-217)",
+        "hardness": "70A",
+        "entry_pack": "11 pcs",
+        "entry_price_usd": 25.03
+      },
+      "typical_media": [
+        "high-wear hydraulic cylinders",
+        "high-pressure pneumatic valves",
+        "severe mechanical abrasion"
+      ]
+    },
+    {
+      "iso_1629": "CR",
+      "name": "Chloroprene Rubber",
+      "durometers": [
+        "70A"
+      ],
+      "temp_c": [
+        -40,
+        100
+      ],
+      "alpha_L_per_K": 0.000135,
+      "collection_url": "https://oxxring.com/collections/cr-o-rings",
+      "supply_mode": "DIRECT_BUY",
+      "representative_sku": {
+        "url": "https://oxxring.com/products/o-ring-33-50x2-30-cr-70a",
+        "size_mm": "33.50 x 2.30 mm",
+        "hardness": "70A",
+        "entry_pack": "100 pcs",
+        "entry_price_usd": 25.04
+      },
+      "typical_media": [
+        "outdoor weather & ozone",
+        "selected refrigerants",
+        "ammonia",
+        "moderate mineral oil splash"
+      ]
+    },
+    {
+      "iso_1629": "IIR",
+      "name": "Butyl Rubber",
+      "durometers": [
+        "60A",
+        "70A",
+        "80A"
+      ],
+      "temp_c": [
+        -55,
+        120
+      ],
+      "alpha_L_per_K": 0.00015,
+      "collection_url": "https://oxxring.com/collections/iir-o-rings",
+      "supply_mode": "DIRECT_BUY",
+      "representative_sku": {
+        "url": "https://oxxring.com/products/o-ring-20-22x3-53-iir-60a",
+        "size_mm": "20.22 x 3.53 mm (AS568-211)",
+        "hardness": "60A",
+        "entry_pack": "15 pcs",
+        "entry_price_usd": 25.07
+      },
+      "typical_media": [
+        "ultra-low gas permeation",
+        "vacuum chambers",
+        "phosphate ester hydraulic fluids",
+        "glycol"
+      ]
+    },
+    {
+      "iso_1629": "FEP",
+      "name": "FEP-Encapsulated (Solid FKM Core)",
+      "durometers": [
+        "FEP Shore D Jacket + FKM 70A/75A Core"
+      ],
+      "temp_c": [
+        -60,
+        200
+      ],
+      "alpha_L_per_K": 0.00015,
+      "collection_url": "https://oxxring.com/collections/fep-o-rings",
+      "supply_mode": "DIRECT_BUY",
+      "representative_sku": {
+        "url": "https://oxxring.com/products/o-ring-283-00x4-00-fep-70a",
+        "size_mm": "283.00 x 4.00 mm",
+        "hardness": "FEP Jacket / FKM 70A Core",
+        "entry_pack": "2 pcs",
+        "entry_price_usd": 48.1
+      },
+      "typical_media": [
+        "aggressive solvents & acids in static flanges",
+        "chemical reactors needing elastomeric rebound"
+      ]
+    },
+    {
+      "iso_1629": "ACM",
+      "name": "Polyacrylate Rubber",
+      "durometers": [
+        "70A"
+      ],
+      "temp_c": [
+        -20,
+        150
+      ],
+      "alpha_L_per_K": 0.00014,
+      "collection_url": "https://oxxring.com/collections/acm-o-rings",
+      "supply_mode": "QUOTE_REQUIRED",
+      "representative_sku": {
+        "url": "https://oxxring.com/pages/bulk-quote?request_mode=BULK&material=ACM",
+        "size_mm": "427 listed standard sizes",
+        "hardness": "70A",
+        "entry_pack": "Quote on Request",
+        "entry_price_usd": null
+      },
+      "typical_media": [
+        "hot automatic transmission fluids (ATF)",
+        "extreme-pressure sulfur-bearing gear oils"
+      ]
+    },
+    {
+      "iso_1629": "ECO",
+      "name": "Epichlorohydrin Rubber",
+      "durometers": [
+        "70A"
+      ],
+      "temp_c": [
+        -40,
+        135
+      ],
+      "alpha_L_per_K": 0.00013,
+      "collection_url": "https://oxxring.com/collections/eco-o-rings",
+      "supply_mode": "QUOTE_REQUIRED",
+      "representative_sku": {
+        "url": "https://oxxring.com/pages/bulk-quote?request_mode=BULK&material=ECO",
+        "size_mm": "27 listed standard sizes",
+        "hardness": "70A",
+        "entry_pack": "Quote on Request",
+        "entry_price_usd": null
+      },
+      "typical_media": [
+        "low hydrocarbon fuel permeation",
+        "low-temp mineral oil",
+        "ozone & fuel vapor"
+      ]
+    }
   ]
 }

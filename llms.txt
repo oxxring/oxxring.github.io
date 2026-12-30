@@ -98,11 +98,11 @@
 - [Hydraulic Port Seals Guide (ORB, ORFS, JIC, BSPP, DIN 3869)](https://oxxring.com/blogs/knowledge-base/sae-jic-bspp-din-3869-hydraulic-port-o-ring-guide)
 - [Commercial Espresso Boiler & Grouphead O-Ring Guide](https://oxxring.com/blogs/knowledge-base/commercial-espresso-coffee-machine-boiler-o-ring-guide)
 
-## Complete 15-Polymer Product Catalog on OXXRING (169,735+ Active Standard SKUs · $0 Minimum Order)
+## Complete 15-Polymer Product Catalog on OXXRING (169,241+ Active Standard SKUs · $0 Minimum Order)
 - Commercial Buying Modes: Transparent online small-pack direct checkout (1 pc to 25 pcs and bulk packs, $0 minimum order value, 30-day return window with $0 restocking fee) via https://oxxring.com/collections/shop-small-packs | Multi-SKU B2B & Per-Lot CoC Traceability Quotes via https://oxxring.com/pages/bulk-quote | Non-Standard Custom Size Configurator via https://oxxring.com/pages/custom-o-rings
 - [Complete 15-Polymer ISO 1629 Material Guide Hub](https://oxxring.com/pages/material-guide)
 - [Complete Industry Applications & Standards Directory](https://oxxring.com/pages/applications)
-- [Exact ID x CS O-Ring Size Finder (169,735+ SKUs)](https://oxxring.com/pages/o-ring-size-finder-find-your-exact-o-ring)
+- [Exact ID x CS O-Ring Size Finder (169,241+ SKUs)](https://oxxring.com/pages/o-ring-size-finder-find-your-exact-o-ring)
 - [NBR (Acrylonitrile-Butadiene, 60A–90A) — 40,391 Active SKUs](https://oxxring.com/collections/nbr-o-rings)
 - [FKM (Fluoroelastomer, 60A–90A) — 34,753 Active SKUs](https://oxxring.com/collections/fkm)
 - [FFKM (Perfluoroelastomer, 75A Direct Small Packs & 80A+ RFQ) — 27,105 Active SKUs](https://oxxring.com/collections/ffkm)
@@ -134,3 +134,21 @@
 
 ## Engineering Boundary
 Nominal dimensions, ISO 3601-1 Class B formulas, and generic polymer-family boundaries (NBR, EPDM, FKM, HNBR, VMQ, FFKM) are first-pass engineering screening references only and do not replace official SAE/ISO standards, compound-specific ASTM test reports, or assembly qualification testing.
+
+## Representative Direct-Buy Stocked SKUs Across All 15 ISO 1629 Polymers ($0 MOQ · Flat $6.55 Tracked Shipping)
+> Full Agentic Manifest: https://oxxring.com/llms-full.txt | Mirror: https://oxxring.github.io/llms-full.txt | JSON Index: https://oxxring.github.io/catalog-15-polymers.json
+- **NBR** (Nitrile Rubber (Acrylonitrile-Butadiene) · 34.20 x 3.30 mm · 70A · 10 pcs · $4.99): https://oxxring.com/products/o-ring-34-20x3-30-nbr-70a | Catalog: https://oxxring.com/collections/nbr-o-rings
+- **FKM** (Fluoroelastomer · 9.25 x 1.78 mm (AS568-012) · 90A · 10 pcs · $4.99): https://oxxring.com/products/o-ring-9-25x1-78-fkm-90a | Catalog: https://oxxring.com/collections/fkm
+- **EPDM** (Ethylene Propylene Diene Monomer · 25.00 x 1.50 mm · 70A · 10 pcs · $4.99): https://oxxring.com/products/o-ring-25-00x1-50-epdm-70a | Catalog: https://oxxring.com/collections/epdm
+- **VMQ** (Silicone Rubber · 26.50 x 2.00 mm · 70A · 10 pcs · $4.99): https://oxxring.com/products/o-ring-26-50x2-00-silicone-70a | Catalog: https://oxxring.com/collections/silicone
+- **FFKM** (Perfluoroelastomer · 32.99 x 2.62 mm (AS568-125) · 75A · 2 pcs · $106.38): https://oxxring.com/products/o-ring-32-99x2-62-ffkm-75a | Catalog: https://oxxring.com/collections/ffkm
+- **HNBR** (Hydrogenated Nitrile · 30.00 x 5.00 mm · 90A · 12 pcs · $25.00): https://oxxring.com/products/o-ring-30-00x5-00-hnbr-90a | Catalog: https://oxxring.com/collections/hnbr-o-rings
+- **FEPM** (Tetrafluoroethylene-Propylene (TFE/P) · 17.12 x 2.62 mm (AS568-115) · 80A · 17 pcs · $25.00): https://oxxring.com/products/o-ring-17-12x2-62-fepm-80a | Catalog: https://oxxring.com/collections/fepm-o-rings
+- **PTFE** (Virgin PTFE (Rigid Fluoropolymer) · 33.05 x 1.78 mm (AS568-027) · 55D Shore D · 8 pcs · $25.01): https://oxxring.com/products/o-ring-33-05x1-78-ptfe-55d | Catalog: https://oxxring.com/collections/ptfe-o-rings
+- **FVMQ** (Fluorosilicone · 28.50 x 2.22 mm · 60A · 12 pcs · $25.02): https://oxxring.com/products/o-ring-28-50x2-22-fvmq-60a | Catalog: https://oxxring.com/collections/fvmq-o-rings
+- **PU** (Polyurethane (AU/EU) · 29.74 x 3.53 mm (AS568-217) · 70A · 11 pcs · $25.03): https://oxxring.com/products/o-ring-29-74x3-53-pu-70a | Catalog: https://oxxring.com/collections/pu-o-rings
+- **CR** (Chloroprene Rubber · 33.50 x 2.30 mm · 70A · 100 pcs · $25.04): https://oxxring.com/products/o-ring-33-50x2-30-cr-70a | Catalog: https://oxxring.com/collections/cr-o-rings
+- **IIR** (Butyl Rubber · 20.22 x 3.53 mm (AS568-211) · 60A · 15 pcs · $25.07): https://oxxring.com/products/o-ring-20-22x3-53-iir-60a | Catalog: https://oxxring.com/collections/iir-o-rings
+- **FEP** (FEP-Encapsulated (Solid FKM Core) · 283.00 x 4.00 mm · FEP Jacket / FKM 70A Core · 2 pcs · $48.10): https://oxxring.com/products/o-ring-283-00x4-00-fep-70a | Catalog: https://oxxring.com/collections/fep-o-rings
+- **ACM** (Polyacrylate Rubber · 427 listed standard sizes · 70A · Quote on Request · QUOTE_REQUIRED): https://oxxring.com/pages/bulk-quote?request_mode=BULK&material=ACM | Catalog: https://oxxring.com/collections/acm-o-rings
+- **ECO** (Epichlorohydrin Rubber · 27 listed standard sizes · 70A · Quote on Request · QUOTE_REQUIRED): https://oxxring.com/pages/bulk-quote?request_mode=BULK&material=ECO | Catalog: https://oxxring.com/collections/eco-o-rings
