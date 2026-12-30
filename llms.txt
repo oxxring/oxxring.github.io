@@ -92,6 +92,8 @@
 - [Mobile Hydraulics & Heavy Equipment Cold-Climate (−40 °C) O-Ring Guide (LT-HNBR, TR10 Contraction & 420 bar Shock Extrusion)](https://oxxring.com/blogs/knowledge-base/mobile-hydraulics-heavy-equipment-cold-climate-o-ring-guide)
 - [Hydrogen Electrolyzer, Fuel Cell & 700 bar Refueling O-Ring Guide (ISO 19880-7 RGD, 30% KOH & Scarf-Cut PEEK Backups)](https://oxxring.com/blogs/knowledge-base/hydrogen-electrolyzer-fuel-cell-700-bar-refueling-o-ring-guide)
 - [Lithium-Ion Battery Manufacturing O-Ring Guide (Hot NMP Slurry, Carbonate Electrolyte HF Acid & Zero-Cu/Zn Dry-Room Seals)](https://oxxring.com/blogs/knowledge-base/lithium-ion-battery-nmp-slurry-carbonate-electrolyte-o-ring-guide)
+- [Industrial Strong Acid & Caustic O-Ring Guide (70–98% H2SO4, 37% HCl, Conc/Fuming HNO3 & Hot 50% NaOH, FFKM/FEPM/Peroxide EPDM)](https://oxxring.com/blogs/knowledge-base/industrial-strong-acid-caustic-o-ring-guide-h2so4-hcl-hno3-naoh)
+- [Transcritical CO2 (R744) Refrigeration & Heat-Pump O-Ring Guide (140 bar RGD/AED, Peroxide HNBR 90A, Low-ACN LT-HNBR −40 °C & Scarf-Cut PTFE Backups)](https://oxxring.com/blogs/knowledge-base/transcritical-co2-r744-refrigeration-chiller-o-ring-guide)
 - [Automotive A/C R134a vs R1234yf O-Ring Guide](https://oxxring.com/blogs/knowledge-base/automotive-ac-r134a-r1234yf-o-ring-size-replacement-guide)
 - [Hydraulic Port Seals Guide (ORB, ORFS, JIC, BSPP, DIN 3869)](https://oxxring.com/blogs/knowledge-base/sae-jic-bspp-din-3869-hydraulic-port-o-ring-guide)
 - [Commercial Espresso Boiler & Grouphead O-Ring Guide](https://oxxring.com/blogs/knowledge-base/commercial-espresso-coffee-machine-boiler-o-ring-guide)
